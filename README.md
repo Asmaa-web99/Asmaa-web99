@@ -124,12 +124,14 @@ I connect industrial engineering and data-driven innovation: predictive maintena
 </table>
 
 <details>
-<summary><strong>📂 More projects</strong></summary>
+<summary><strong>📂 Projects in progress</strong></summary>
 
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| [Industrial Monitoring & Anomaly Detection](https://github.com/Asmaa-web99/Industriel_monitoring_anomaly_detection) | IoT monitoring and anomaly detection prototype | Python · scikit-learn · FastAPI · Plotly |
-| MaintiDoc *(private project)* | Multimodal RAG assistant for industrial maintenance | LangGraph · RAG · MCP |
+| Project | Focus | Stack / planned stack | Status |
+| :--- | :--- | :--- | :--- |
+| [Predictive Maintenance Agent](https://github.com/IsmailFD478/predictive-maintenance-agent) *(team project)* | Anomaly detection, RUL estimation and maintenance planning | Python · MQTT · TimescaleDB · MLflow · Grafana · Docker | 🟢 In progress |
+| [Predictive Maintenance in Uncertain Manufacturing](https://github.com/Userhilal/predictive-maintenance-uncertain-manufacturing) *(team project)* | Uncertainty-aware failure prediction and multimodal maintenance decision support | Python · Predictive ML · RAG (planned) | 🟡 Data & design phase |
+| MaintiDoc *(private project)* | Agentic multimodal RAG assistant for industrial maintenance | LangGraph · MCP · Ollama · pgvector | 🟢 In progress |
+| Flight Delay Prediction & Analytics | Distributed aviation analytics and delay prediction | Spark MLlib · Kafka · Docker (planned) | 🟡 Planned / in development |
 
 </details>
 
