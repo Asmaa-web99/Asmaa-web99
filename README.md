@@ -2,13 +2,13 @@
   <img src="./banner.png" width="100%" alt="Asmaa EL RHERARI — Data & AI Engineering"/>
 </p>
 
-<h2 align="center">Asmaa EL RHERARI</h2>
-<h3 align="center">Machine Learning · Data Analytics · Business Intelligence · Industrial AI</h3>
 <p align="center">EMSI Casablanca · State Engineer in Process &amp; Materials Engineering</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/PFE-6%20months%20%7C%20March%202027-087E8B?style=for-the-badge&logoColor=white" alt="Seeking a six-month PFE from March 2027" />
   <a href="https://www.linkedin.com/in/asmaaelrherari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://drive.google.com/file/d/1YkiKh1MtYh0hfiwRghSc-5YQh8radE-H/view?usp=drivesdk">
+  <img src="https://img.shields.io/badge/DOWNLOAD%20CV-6C5CE7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV"/></a>
   <img src="https://img.shields.io/badge/Casablanca-Morocco-304A72?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Casablanca, Morocco"/>
 </p>
 
