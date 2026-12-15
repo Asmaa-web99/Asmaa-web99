@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101D38,55:22577A,100:0DAD9C&height=190&section=header&text=ASMAA%20EL%20RHERARI&fontSize=35&fontColor=FFFFFF&fontAlignY=37&desc=DATA%20%26%20AI%20ENGINEERING&descSize=16&descAlignY=60&animation=fadeIn" alt="Asmaa El Rherari — Data and AI Engineering" />
+  <img src="./banner.png" width="100%" alt="Asmaa EL RHERARI — Data & AI Engineering"/>
 </p>
 
 <h2 align="center">Asmaa EL RHERARI</h2>
